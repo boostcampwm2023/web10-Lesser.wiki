@@ -1,0 +1,41 @@
+<h1><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki">🏠Home</a></h1>
+<h1>🎯팀 규칙</h1>
+<ul>
+  <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/%E2%9B%B3%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">⛳그라운드 룰</a></li>
+  <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a></li>
+  <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/%EC%A7%80%EB%9D%BC-%EC%BB%A8%EB%B2%A4%EC%85%98">지라 컨벤션</a></li>
+  <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5">깃 브랜치 전략</a></li>
+</ul>
+<h1>💻프로젝트</h1>
+  <ul>
+    <li>🛠️기술 스택</li>
+    <li>🗂️백로그</li>
+  </ul>
+<h1>📃문서</h1>
+<details>
+  <summary><h2>☀데일리 스크럼</h2></summary>
+  <details>
+    <summary>1주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day3-%E2%80%90-23.11.08-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
+    </ul>
+  </details>
+</details>
+<details>
+  <summary><h2>🗨️회의록</h2></summary>
+  <details>
+    <summary>1주차</summary>
+  </details>
+</details>
+<details>
+  <summary><h2>📚팀 회고</h2></summary>
+  <details>
+    <summary>1주차</summary>
+  </details>
+</details>
+<details>
+  <summary><h2>✍️개인 회고</h2></summary>
+  <details>
+    <summary>1주차</summary>
+  </details>
+</details>
