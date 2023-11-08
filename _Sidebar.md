@@ -12,30 +12,26 @@
     <li>🗂️백로그</li>
   </ul>
 <h1>📃문서</h1>
+
+<h2>☀데일리 스크럼</h2>
 <details>
-  <summary>☀데일리 스크럼</summary>
-  <details>
-    <summary>1주차</summary>
-    <ul>
-      <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day3-%E2%80%90-23.11.08-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
-    </ul>
-  </details>
+  <summary>1주차</summary>
+      <ul>
+        <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day3-%E2%80%90-23.11.08-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
+      </ul>
 </details>
+
+<h2>🗨️회의록</h2>
 <details>
-  <summary><h2>🗨️회의록</h2></summary>
-  <details>
-    <summary>1주차</summary>
-  </details>
+  <summary>1주차</summary>
 </details>
+
+<h2>📚팀 회고</h2>
 <details>
-  <summary><h2>📚팀 회고</h2></summary>
-  <details>
-    <summary>1주차</summary>
-  </details>
+  <summary>1주차</summary>
 </details>
+
+<h2>✍️개인 회고</h2>
 <details>
-  <summary><h2>✍️개인 회고</h2></summary>
-  <details>
-    <summary>1주차</summary>
-  </details>
+  <summary>1주차</summary>
 </details>
