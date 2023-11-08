@@ -13,7 +13,7 @@
   </ul>
 <h1>📃문서</h1>
 <details>
-  <summary><h2>☀데일리 스크럼</h2></summary>
+  <summary>☀데일리 스크럼</summary>
   <details>
     <summary>1주차</summary>
     <ul>
