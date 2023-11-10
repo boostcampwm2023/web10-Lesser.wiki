@@ -18,6 +18,7 @@
   <summary>1주차</summary>
       <ul>
         <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day3-%E2%80%90-23.11.08-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
+        <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day4-%E2%80%90-23.11.09-%EC%8A%A4%ED%81%AC%EB%9F%BC">day4</a></li>
       </ul>
 </details>
 
