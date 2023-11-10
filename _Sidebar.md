@@ -30,6 +30,11 @@
 <h2>📚팀 회고</h2>
 <details>
   <summary>1주차</summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day2-%E2%80%90-23.11.07-%ED%8C%80%ED%9A%8C%EA%B3%A0">day2</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day3-%E2%80%90-23.11.08-%ED%8C%80%ED%9A%8C%EA%B3%A0">day3</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day4-%E2%80%90-23.11.09-%ED%8C%80%ED%9A%8C%EA%B3%A0">day4</a></li>
+  </ul>
 </details>
 
 <h2>✍️개인 회고</h2>
