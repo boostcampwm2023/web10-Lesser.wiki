@@ -27,6 +27,8 @@
     <ul>
       <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day1-%E2%80%90-23.11.13-%EC%8A%A4%ED%81%AC%EB%9F%BC#%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%A7%84%ED%96%89%EC%9E%90--%EA%B9%80%EC%84%9C%EC%A0%95">day1</a>
       </li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day2-%E2%80%90-23.11.14-%EC%8A%A4%ED%81%AC%EB%9F%BC">day2</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
     </ul>
 </details>
 
@@ -48,6 +50,7 @@
   <summary>2주차</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day4-%E2%80%90-23.11.13-%ED%8C%80%ED%9A%8C%EA%B3%A0">day1</a></li>
+
   </ul>
 </details>
 
