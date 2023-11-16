@@ -33,9 +33,8 @@
 </details>
 
 <h2>🗨️회의록</h2>
-<details>
-  <summary>1주차</summary>
-</details>
+<li><a href="https://plastic-toad-cb0.notion.site/d5716084a75c42b4b56de5d1d2117e04?pvs=4">회의록</a></li>
+
 
 <h2>📚팀 회고</h2>
 <details>
