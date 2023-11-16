@@ -63,7 +63,3 @@
   </ul>
 </details>
 
-<h2>🧑‍🏫학습 공유</h2>
-<ul>
-  <li><a href="https://plastic-toad-cb0.notion.site/37a0243a9c9e421eb76ab995e4382fc3?pvs=4">학습 공유 노션 링크</a></li>
-</ul>
