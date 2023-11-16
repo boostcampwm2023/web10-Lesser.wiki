@@ -29,7 +29,7 @@
       </li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day2-%E2%80%90-23.11.14-%EC%8A%A4%ED%81%AC%EB%9F%BC">day2</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
-    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day4-%E2%80%90-23.11.16-%EC%8A%A4%ED%81%AC%EB%9F%BC">day4</a></li>
     </ul>
 </details>
 
