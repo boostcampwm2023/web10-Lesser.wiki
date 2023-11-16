@@ -8,8 +8,8 @@
 </ul>
 <h1>💻프로젝트</h1>
   <ul>
-    <li>🛠️기술 스택</li>
-    <li>🗂️백로그</li>
+    <li><a href="https://plastic-toad-cb0.notion.site/a14212c2a49b40a78f7dd799a30c3d30?pvs=4">🛠️기술 스택</a></li>
+    <li><a href="https://www.notion.so/1b555ef8828c44869063f71f81cfaaba?v=555ffb27ea4f4657befd50b22ec18a58&pvs=4">🗂️백로그</a></li>
   </ul>
 <h1>📃문서</h1>
 
