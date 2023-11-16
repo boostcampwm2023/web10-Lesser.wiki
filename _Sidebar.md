@@ -50,6 +50,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day4-%E2%80%90-23.11.13-%ED%8C%80%ED%9A%8C%EA%B3%A0">day1</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day2-%E2%80%90-23.11.14-%ED%8C%80%ED%9A%8C%EA%B3%A0">day2</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%ED%8C%80%ED%9A%8C%EA%B3%A0">day3</a></li>
 
   </ul>
 </details>
