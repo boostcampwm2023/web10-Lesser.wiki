@@ -62,6 +62,12 @@
     <li><a href="https://velog.io/@dongind/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-9%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">김용현</a></li>
   </ul>
 </details>
+<details>
+  <summary>2주차</summary>
+  <ul>
+    <li><a href="https://velog.io/@onetwode/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%EB%A9%A4%EB%B2%84%EC%8B%AD-%EA%B7%B8%EB%A3%B9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">권수린</a></li>
+  </ul>
+</details>
 
 <h2>🧑‍🏫기술 공유</h2>
 <ul>
