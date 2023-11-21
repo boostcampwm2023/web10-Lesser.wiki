@@ -30,7 +30,14 @@
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day2-%E2%80%90-23.11.14-%EC%8A%A4%ED%81%AC%EB%9F%BC">day2</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day4-%E2%80%90-23.11.16-%EC%8A%A4%ED%81%AC%EB%9F%BC">day4</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day5-%E2%80%90-23.11.17-%EC%8A%A4%ED%81%AC%EB%9F%BC">day5</a></li>
     </ul>
+</details>
+<details>
+  <summary>3주차</summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week3.-Day1-%E2%80%90-23.11.20-%EC%8A%A4%ED%81%AC%EB%9F%BC">day1</a></li>
+  </ul>
 </details>
 
 <h2>🗨️회의록</h2>
@@ -52,6 +59,13 @@
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week1.-Day4-%E2%80%90-23.11.13-%ED%8C%80%ED%9A%8C%EA%B3%A0">day1</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day2-%E2%80%90-23.11.14-%ED%8C%80%ED%9A%8C%EA%B3%A0">day2</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%ED%8C%80%ED%9A%8C%EA%B3%A0">day3</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day4-%E2%80%90-23.11.16-%ED%8C%80%ED%9A%8C%EA%B3%A0">day4</a></li>
+  </ul>
+</details>
+<details>
+  <summary>3주차</summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week3.-Day1-%E2%80%90-23.11.21-%ED%8C%80%ED%9A%8C%EA%B3%A0">day1</a></li>
   </ul>
 </details>
 
