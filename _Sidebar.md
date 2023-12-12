@@ -60,6 +60,12 @@
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week5.-Day4-%E2%80%90-23.12.07-%EC%8A%A4%ED%81%AC%EB%9F%BC">day4</a></li>
   </ul>
 </details>
+<details>
+  <summary>6주차</summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week6.-Day2-%E2%80%90-23.12.12-%EC%8A%A4%ED%81%AC%EB%9F%BC">day2</a></li>
+  </ul>
+</details>
 
 <h2>🗨️회의록</h2>
 <li><a href="https://plastic-toad-cb0.notion.site/d5716084a75c42b4b56de5d1d2117e04?pvs=4">회의록</a></li>
@@ -81,12 +87,24 @@
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day2-%E2%80%90-23.11.14-%ED%8C%80%ED%9A%8C%EA%B3%A0">day2</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day3-%E2%80%90-23.11.15-%ED%8C%80%ED%9A%8C%EA%B3%A0">day3</a></li>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day4-%E2%80%90-23.11.16-%ED%8C%80%ED%9A%8C%EA%B3%A0">day4</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week2.-Day5-%E2%80%90-23.11.17-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0">주간회고</a></li>
   </ul>
 </details>
 <details>
   <summary>3주차</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week3.-Day1-%E2%80%90-23.11.21-%ED%8C%80%ED%9A%8C%EA%B3%A0">day1</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week3.-Day2-%E2%80%90-23.11.22-%ED%8C%80%ED%9A%8C%EA%B3%A0">day2</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week3.-Day3-%E2%80%90-23.11.23-%ED%8C%80%ED%9A%8C%EA%B3%A0">day3</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week3.-Day4-%E2%80%90-23.11.24-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">주간회고</a></li>
+  </ul>
+</details>
+<details>
+  <summary>4주차</summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week4.-Day1-%E2%80%90-23.11.27-%ED%8C%80%ED%9A%8C%EA%B3%A0">day1</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week4.-Day2-%E2%80%90-23.11.28-%ED%8C%80%ED%9A%8C%EA%B3%A0">day2</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week4.-Day5-%E2%80%90-23.12.01-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0">주간회고</a></li>
   </ul>
 </details>
 
