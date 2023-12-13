@@ -64,6 +64,7 @@
   <summary>6주차</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week6.-Day2-%E2%80%90-23.12.12-%EC%8A%A4%ED%81%AC%EB%9F%BC">day2</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web10-Lesser/wiki/Week6.-Day3-%E2%80%90-23.12.13-%EC%8A%A4%ED%81%AC%EB%9F%BC">day3</a></li>
   </ul>
 </details>
 
